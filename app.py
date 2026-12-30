@@ -311,9 +311,9 @@ with st.sidebar:
     st.divider()
 
     st.markdown("**Intelligence artificielle**")
-    st.caption("Deep Learning · NLP · 2026/2027")
-    st.caption("Master Data Science & Genie Logiciel")
-    st.caption("Execution locale · CPU")
+    st.caption("Deep Learning · NLP · 2026-2027")
+    st.caption("Master Data Science & Génie Logiciel")
+    st.caption("Streamlit Cloud · CPU")
 
 # ==========================================
 # ACCUEIL
@@ -695,3 +695,4 @@ st.markdown("""
     <br><br>2026 &middot; Deep Learning & NLP
 </div>
 """, unsafe_allow_html=True)
+
