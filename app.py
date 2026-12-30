@@ -314,6 +314,25 @@ with st.sidebar:
     st.caption("Deep Learning · NLP · 2026-2027")
     st.caption("Master Data Science & Génie Logiciel")
     st.caption("Streamlit Cloud · CPU")
+    st.divider()
+
+    st.markdown("""
+    <div style="padding:15px 0;">
+        <div style="font-size:10px;letter-spacing:2px;color:#DCA44C;">
+            CONÇU ET DÉVELOPPÉ PAR
+        </div>
+        <div style="font-family:Georgia;font-size:23px;margin-top:12px;">
+            Ndeye Kewe Ndiaye
+        </div>
+        <div style="font-size:13px;margin-top:8px;">
+            Data Science & Génie Logiciel
+        </div>
+        <div style="font-size:12px;margin-top:8px;">
+            Année académique 2026-2027
+        </div>
+    </div>
+    """, unsafe_allow_html=True)
+
 
 # ==========================================
 # ACCUEIL
@@ -695,4 +714,5 @@ st.markdown("""
     <br><br>2026 &middot; Deep Learning & NLP
 </div>
 """, unsafe_allow_html=True)
+
 
