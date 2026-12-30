@@ -1,0 +1,11 @@
+{
+    "model_name": "Bidirectional GRU",
+    "max_length": 21,
+    "vocab_size": 9591,
+    "padding": "pre",
+    "truncating": "pre",
+    "labels": {
+        "0": "Positive",
+        "1": "Negative"
+    }
+}

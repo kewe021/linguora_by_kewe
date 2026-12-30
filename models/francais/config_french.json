@@ -1,0 +1,5 @@
+{
+    "model_name": "LSTM",
+    "max_len": 174,
+    "voc_size": 33120
+}

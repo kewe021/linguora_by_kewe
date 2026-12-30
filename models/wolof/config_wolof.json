@@ -1,0 +1,10 @@
+{
+    "langue": "wolof",
+    "voc_size": 25881,
+    "max_len": 806,
+    "input_length": 805,
+    "padding": "pre",
+    "epochs": 100,
+    "batch_size": 128,
+    "seed": 42
+}
